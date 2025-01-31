@@ -1,6 +1,6 @@
 # Welcome to the project-prayitworks wiki!
 
-## Team Meetings : 
+## Team Meetings 🧑‍💻: 
 
 * Meeting 1 
 
