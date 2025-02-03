@@ -2,8 +2,13 @@
 
 ## Team Meetings 🧑‍💻: 
 
-* Meeting 1 
+* This document is where all group meeting minutes are taken: https://docs.google.com/document/d/1yT86jJXJJpuHECerQv6Nne5KKRg01ANDcvnRh_eHglA/edit?tab=t.0
 
-### Jan 29th  ->
+* This document is where all Frontend meeting minutes are taken:
 
-1. We started our project part 1. We have a project board, where we will be assigning/choosing roles. 
+* This document is where all Backend meeting minutes are taken: 
+
+
+* Meeting 1 (Full Team Meeting) --> January 29th 
+* Meeting 2 (Full Team Meeting) --> February 29th 
+
