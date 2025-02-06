@@ -9,6 +9,7 @@
 * This document is where all Backend meeting minutes are taken: 
 
 
-* Meeting 1 (Full Team Meeting) --> January 29th 
-* Meeting 2 (Full Team Meeting) --> February 29th 
+* Meeting 1 (Full Team Meeting + TA) --> January 29, 2025
+* Meeting 2 (Full Team Meeting) --> February 2, 2025 
+* Meeting 3 (Full Team Meeting + TA) --> February 6, 2025 
 
