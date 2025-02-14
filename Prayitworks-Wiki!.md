@@ -12,4 +12,8 @@
 * Meeting 1 (Full Team Meeting + TA) --> January 29, 2025
 * Meeting 2 (Full Team Meeting) --> February 2, 2025 
 * Meeting 3 (Full Team Meeting + TA) --> February 6, 2025 
+* Meeting 4 (Frontend) --> February 7, 2025
+* Meeting 5 (Full Team Meeting) --> February 9, 2025
+* Meeting 6 (Full Team Meeting + TA) --> February 12, 2025
+* Meeting 7 (Frontend) --> February 14, 2025
 
