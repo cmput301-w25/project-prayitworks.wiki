@@ -5,6 +5,7 @@
 _**Wednesday Jan 29, 2025- Group Meeting**_
 
 Attendees: Riya, Shreya, Brian, Mayank, Faiaz
+
 Missing: Bashir
 
 First group meeting to go over basic instructions -- we started the wiki.
@@ -12,21 +13,21 @@ First group meeting to go over basic instructions -- we started the wiki.
 _**Sunday Feb 2, 2025- Group Meeting**_
 
 Attendees: Riya, Shreya, Brian, Mayank, Bashir, Faiaz
+
 Missing: N/A
 
 **Purpose: **
-R
-iya: Introduce this meeting minute template I created which will be updated every meeting. Get any feedback and a backup minuter in case I am unable to make it to a meeting → Shreya / Faiaz 
+Riya: Introduce this meeting minute template I created which will be updated every meeting. Get any feedback and a backup minuter in case I am unable to make it to a meeting → Shreya / Faiaz 
 
 * Group: Go over Project Part 2 details 
 * Group: Designate tasks
 * Group: Plan check in dates and times (according to availability)
-* Shreya to post a poll on Monday to decide what day/time we’ll be meeting 
-*      Sunday looks like a good day 
+* Shreya to post a poll on Monday to decide what day/time we’ll be meeting (Sunday looks like a good day) 
 * 2 mandatory meetings / rest will be decided as needed 
 * Group: Tentative date by which all tasks should be completed (with sufficient time to check in with TA)
 —--------------------
 Backend: Brian, Mayank, Faiaz
+
 Frontend: Riya, Shreya, Bashir 
 
 Here's the breakdown of the tasks and subtasks for the project from reading over the requirements:
@@ -45,6 +46,7 @@ Collaborate with the assigned TA to finalize the breakdown and scope of the user
 Set Milestones
 Use GitHub’s Project Milestone feature to indicate issues to be completed by the Halfway Checkpoint.
 [Backend]: The story point estimation and breaking down of stories, managing the backlog. 
+
 2. User Interface Mockups and Storyboard Sequences 
 Create Main User Interface Mockups
 Diagram the layout of the main user interface with comments on important elements.
@@ -62,6 +64,7 @@ Link Requirements
 Make sure all requirements are covered and referenced within the diagrams.
 the story point estimation and breaking down of stories 
 [Frontend]: It involves visualizing the layout and interaction of the flow of the application. Figma will be used. 
+
 3. OO Analysis
 Create CRC Cards
 Document the initial object-oriented analysis using Class-Responsibility-Collaborator (CRC) cards.
@@ -71,6 +74,7 @@ Create Links in Wiki
 Add links to the CRC cards in the Wiki section of the project.
 Back-end : This is primarily a back-end task since it involves identifying and detailing the core classes that will interact with the data model. 
 Front-end : The front-end team should also be involved because the object-oriented design will affect how the front-end will interact with the back-end (APIs, data handling, etc.).
+
 4. Tool Use and PM
 GitHub Usage 
 Ensure all team members use GitHub regularly to share files for the project deliverables.
@@ -126,11 +130,11 @@ Analysis
 CRC Cards:
 Initial cards created to define the responsibilities, collaborators, and classes for the system design. [List cards and details.]
 
-Meeting 5 (Full Team Meeting) --> February 9, 2025
 
 
 _**Feb 7, 2025 Frontend Meeting**_
 Attendees: Riya, Shreya
+
 Missing: Bashir
 
 Discussion Points:
@@ -152,6 +156,7 @@ Next Steps: Updating everything on the project Wiki, formatting content, and ens
 _**Wednesday Feb 12, 2025- Group Meeting**_
 
 Attendees: Riya, Shreya, Brian, Mayank, Bashir, Faiaz
+
 Missing: Bashir
 
 Backend & Frontend Updates: Shared progress and ensured both teams were aligned.
@@ -163,6 +168,7 @@ Next Steps: Updating everything on the project Wiki, formatting content, and ens
 _**Feb 14, 2025 Frontend Meeting**_
 
 Attendees: Riya, Shreya
+
 Missing: Bashir
 
 Discussion Points:
@@ -173,6 +179,7 @@ Final Review: Ensured all screens and UI components were properly formatted and 
 _**Mar 2, 2025 Team Meeting**_
 
 Attendees: Riya, Shreya, Brian, Bashir, Faiaz
+
 Missing: Mayank
 
 Did everyone complete their designated part (Y/N) ? (I’ll double check as we are meeting or by tonight)
@@ -183,7 +190,6 @@ Brian  (Y) - done 3 US, 1 US requires further support
 Faiaz (Y) 
 Mayank (N) 
 Bashir (Y) 
-
 
 Project Part 3 Checklist:
 
@@ -236,13 +242,17 @@ How will you split it up?
 Sending work to TA – Today after meeting?
 
 _**Mar 5, 2025 Team Meeting**_
+
 Attendees: Shreya, Brian
+
 Missing:   Bashir, Mayank, Faiaz, Riya
 
 Meeting with the TA - went over basics nothing important. There was a suggestion made by our TA regarding splitting work. We've done it more like frontend and backend but can assign user stories to everyone. Good discussion topic for next meeting
 
 _**Mar 9, 2025 Team Meeting**_
+
 Attendees: Riya, Shreya, Brian, Mayank
+
 Missing: Bashir, Faiaz
 
 Went over project part 3 updates. Everyone shared what has been completed and what is left. All roles were assigned (refer to checklist above)
