@@ -8,3 +8,6 @@ Figma Link: https://www.figma.com/design/fAawvO19dWsTpm4jeUPEgC/Final-Project-Mo
 <img width="1079" alt="Screen Shot 2025-02-14 at 2 14 34 PM" src="https://github.com/user-attachments/assets/7fa75f44-0651-4f7a-b07b-5ae0e1d855e5" />
 
 
+![Final Project Mock up_final](https://github.com/user-attachments/assets/50ef250d-879e-4617-b397-8e221fdfc2ca)
+
+
