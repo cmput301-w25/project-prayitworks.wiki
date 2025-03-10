@@ -2,34 +2,35 @@
 
 ## Team Meetings 🧑‍💻: 
 
-* This document is where all group meeting minutes are taken
+_**Wednesday Jan 29, 2025- Group Meeting**_
 
-Wednesday Jan 29, 2025- Group Meeting
 Attendees: Riya, Shreya, Brian, Mayank, Faiaz
 Missing: Bashir
 
 First group meeting to go over basic instructions -- we started the wiki.
 
-Sunday Feb 2, 2025- Group Meeting
+_**Sunday Feb 2, 2025- Group Meeting**_
 
 Attendees: Riya, Shreya, Brian, Mayank, Bashir, Faiaz
 Missing: N/A
 
-Purpose: 
-Riya: Introduce this meeting minute template I created which will be updated every meeting 
+**Purpose: **
+R
+iya: Introduce this meeting minute template I created which will be updated every meeting. Get any feedback and a backup minuter in case I am unable to make it to a meeting → Shreya / Faiaz 
 
-Get any feedback and a backup minuter in case I am unable to make it to a meeting → Shreya / Faiaz 
-Group: Go over Project Part 2 details 
-Group: Designate tasks
-Group: Plan check in dates and times (according to availability)
-Shreya to post a poll on Monday to decide what day/time we’ll be meeting 
-Sunday looks like a good day 
-2 mandatory meetings / rest will be decided as needed 
-Group: Tentative date by which all tasks should be completed (with sufficient time to check in with TA)
+* Group: Go over Project Part 2 details 
+* Group: Designate tasks
+* Group: Plan check in dates and times (according to availability)
+* Shreya to post a poll on Monday to decide what day/time we’ll be meeting 
+*      Sunday looks like a good day 
+* 2 mandatory meetings / rest will be decided as needed 
+* Group: Tentative date by which all tasks should be completed (with sufficient time to check in with TA)
 —--------------------
 Backend: Brian, Mayank, Faiaz
 Frontend: Riya, Shreya, Bashir 
+
 Here's the breakdown of the tasks and subtasks for the project from reading over the requirements:
+
 1. Refine Requirements 
 Form Initial Product Backlog
 Compile the partial user stories into a product backlog.
@@ -111,6 +112,7 @@ Milestones
 Milestone 1: [Description, expected date of completion]
 Milestone 2: [Description, expected date of completion]
 Milestone 3: [Description, expected date of completion]
+
 Mock-ups
 Description:
 Overview of the UI design, key features, and user flows.
@@ -124,19 +126,21 @@ Analysis
 CRC Cards:
 Initial cards created to define the responsibilities, collaborators, and classes for the system design. [List cards and details.]
 
-* Meeting 5 (Full Team Meeting) --> February 9, 2025
+Meeting 5 (Full Team Meeting) --> February 9, 2025
 
 
-Feb 7, 2025 Frontend Meeting
+_**Feb 7, 2025 Frontend Meeting**_
 Attendees: Riya, Shreya
 Missing: Bashir
+
 Discussion Points:
 Color Scheme: Decided on the primary and secondary color palette for the UI.
 Screen Planning: Sketched out the design for different screens and finalized layout.
 User Stories Completion: Assigned tasks to ensure all user stories are completed.
 Work Split: Divided remaining frontend tasks among team members to meet deadlines.
 
-Wednesday Feb 9, 2025- Group Meeting
+_**Wednesday Feb 9, 2025- Group Meeting**_
+
 Attendees: Riya, Shreya, Faiaz, Bashir 
 Missing: Brian, Mayank 
 
@@ -145,7 +149,8 @@ TA Discussion: Talked to the TA about group progress and received feedback on wo
 Project Work Review: Discussed completed tasks and identified next steps.
 Next Steps: Updating everything on the project Wiki, formatting content, and ensuring all connections between tasks are properly documented.
 
-Wednesday Feb 12, 2025- Group Meeting
+_**Wednesday Feb 12, 2025- Group Meeting**_
+
 Attendees: Riya, Shreya, Brian, Mayank, Bashir, Faiaz
 Missing: Bashir
 
@@ -155,15 +160,18 @@ Project Work Review: Evaluated completed tasks and identified next steps.
 Next Steps: Updating everything on the project Wiki, formatting content, and ensuring all connections between tasks are properly documented.
 
 
-Feb 14, 2025 Frontend Meeting
+_**Feb 14, 2025 Frontend Meeting**_
+
 Attendees: Riya, Shreya
 Missing: Bashir
+
 Discussion Points:
 Final Touches: Completed the finishing touches on the frontend UI.
 Uploading Work: Uploaded all frontend-related work to the project repository.
 Final Review: Ensured all screens and UI components were properly formatted and functional.
 
-Mar 2, 2025 Team Meeting
+_**Mar 2, 2025 Team Meeting**_
+
 Attendees: Riya, Shreya, Brian, Bashir, Faiaz
 Missing: Mayank
 
@@ -227,41 +235,14 @@ How will you split it up?
 
 Sending work to TA – Today after meeting?
 
-Other requirements (each member is responsible for this and if not their mark will be affected.
-
-Demonstration: During your team's assigned lab section in the week after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo. Tool use: Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
-Faiaz Task List: 
-Did the initial version and wrote the backend code for User Stories: 01.01.01, 01.02.01, 01.03.01, 01.04.01, 04.03.01 (Brian took the responsibility to connect it to the new Front-end)
-
-Completed User Stories: 02.02.01, 02.03.01, 02.04.01, 06.01.01
-
-Fixed all of the Project errors and bugs from merging the front-end branches and database implementation.
-Bashir Task List:
-Designed and implemented the following screens/xml codebases:
-Delete Mood of an Event in Mood History Screen
-Changing View of Event in Mood History Screen
-Searching for Participant Screen
-Searching for Participant Result Screen
-Confirmation of Sending Follower Request Screen
-User Receiving Follower Request Screen
-Adding Friend Screen
-Filter Mood History by Word Screen
-Viewing Details of an Event in Mood History Screen
-Pressing on View Details of an Event in Mood History Screen
-Edit Mood of an Event in Mood History Screen
-Network Moods Screen
-Selecting Map Icon from Network Moods Screen
-Selecting Pin on the Map View
-Selecting Radius of Friends on Map Mode
-
-Mar 5, 2025 Team Meeting
+_**Mar 5, 2025 Team Meeting**_
 Attendees: Shreya, Brian
 Missing:   Bashir, Mayank, Faiaz, Riya
 
-To be updated 
+Meeting with the TA - went over basics nothing important. There was a suggestion made by our TA regarding splitting work. We've done it more like frontend and backend but can assign user stories to everyone. Good discussion topic for next meeting
 
-Mar 9, 2025 Team Meeting
+_**Mar 9, 2025 Team Meeting**_
 Attendees: Riya, Shreya, Brian, Mayank
 Missing: Bashir, Faiaz
 
-To be updated
+Went over project part 3 updates. Everyone shared what has been completed and what is left. All roles were assigned (refer to checklist above)
