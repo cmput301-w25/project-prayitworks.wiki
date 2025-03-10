@@ -176,6 +176,8 @@ Final Touches: Completed the finishing touches on the frontend UI.
 Uploading Work: Uploaded all frontend-related work to the project repository.
 Final Review: Ensured all screens and UI components were properly formatted and functional.
 
+
+**THERE WERE MANY SUB GROUP MEETINGS HELD OVER READING WEEK AND THE WEEK PRIOR BETWEEN DIFFERENT GROUP MEMBERS BASED ON WORK - Team meeting on Sunday before the end of reading week was more to align ourselves for project part 3 and has been summarized in the checklist below**
 _**Mar 2, 2025 Team Meeting**_
 
 Attendees: Riya, Shreya, Brian, Bashir, Faiaz
