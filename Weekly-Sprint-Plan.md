@@ -11,7 +11,7 @@ For this week, the user stories the team will be working on include:
 | `US 04.04.01`  | (_As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word._  | Shreya | March 17 |  
 Remaining User Stories After this Week: 10  
 
-**For the Week of March 17 - March 24**
+**For the Week of March 17 - March 23**
 For this week, the user stories the team will be working on include:
 
 | User Story  | User Story Description | Assignee | Estimated Completion Date |
