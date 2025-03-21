@@ -31,7 +31,7 @@ For this week, the user stories the team will be working on include:
 | `US 05.02.02`  | _As a participant, I want to view all users who have requested to follow me._  | Riya | March 23 |
 | `US 05.04.01`  | _As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week._  | Shreya | March 23 |
 | `US 05.05.01`  | _As a participant, I want to filter my mood following list to show only mood events with a particular emotional state._  | Shreya | March 23 |
-| `US 05.07.01`  | _As a participant, I want to filter my mood following list to show only mood events with a particular emotional state._  | Shreya | March 23 |
+| `US 05.07.02`  | _As a participant, I want to view all comments on a given mood event._  | Shreya | March 23 |
 
 Remaining User Stories After this Week: 0  
 
