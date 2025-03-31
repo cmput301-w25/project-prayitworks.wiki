@@ -257,4 +257,106 @@ Attendees: Riya, Shreya, Brian, Mayank
 
 Missing: Bashir, Faiaz
 
-Went over project part 3 updates. Everyone shared what has been completed and what is left. All roles were assigned (refer to checklist above)
+Went over project part 3 updates. Everyone shared what has been completed and what is left. All roles were assigned (refer to checklist above). The team has one additional task to do, backend is done most of the US for this part and Riya is going to finish UML. 
+
+_**Mar 12, 2025 Team Meeting**_
+
+Attendees: Riya, Shreya, Brian, Mayank, Bashir Faiaz
+
+1. Project Part 3 Demo
+
+Majority of the meeting was spent showcasing the progress on Project Part 3. Team members provided feedback on the implementation and discussed any immediate fixes or improvements.
+
+2. Shared Updates & Next Steps
+Team members discussed the upcoming tasks and deliverables for Project Part 4. Each person shared their focus areas and responsibilities for the next sprint. Identified key technical challenges and brainstormed potential solutions.
+
+3. Sprint Plan
+
+Brian confirmed that the sprint plan for the upcoming weeks until Project Part 4 will be finalized and shared by Sunday. The plan will outline deadlines, priorities, and key milestones to ensure smooth progress.
+
+4. "Wow" Factors for the App
+
+Discussed potential features that could enhance the user experience and make the app stand out (the same ideas on the first figma board were discussed).
+
+5. Next Steps & Action Items
+
+Brian to finalize and distribute the sprint plan. Each team member to begin working on assigned tasks for Project Part 4. Follow-up meeting scheduled for March 16 to review progress.
+
+_**Mar 16, 2025 Team Meeting**_
+
+Attendees: Riya, Shreya, Brian, Mayank, Bashir Faiaz
+
+1. Discussion on Project Part 4
+
+Reviewed upcoming tasks and goals for Project Part 4. Assigned responsibilities for different sections of development.
+
+2. Firebase Issue
+
+Identified an issue with Firebase integration affecting data syncing. Team discussed possible fixes, and a plan was made to resolve it before the next sprint.
+
+3. UML Diagrams
+
+Decided on the structure and components for the UML diagrams. Assigned ownership for creating and reviewing diagrams.
+
+4. Wiki Updates
+
+Reviewed tasks listed on the project wiki and assigned team members for updates. Ensured documentation reflects the latest progress and changes.
+
+5. Progress Showcase
+Everyone shared their current status on assigned tasks. Discussed improvements and upcoming priorities.
+
+_**Mar 19, 2025 Team Meeting**_
+Attendees: Riya, Shreya, Brian, Mayank Faiaz
+Missing: Bashir
+
+1. Continued Work on Project Part 4
+Reviewed progress since the last meeting. Addressed remaining challenges related to the Firebase issue.
+
+2. UML Diagram Completion
+
+Checked the progress of UML diagrams. Made refinements based on feedback from the team.
+
+3. Wiki Updates
+Confirmed that most wiki tasks were updated. Assigned final updates to ensure accuracy *However more updates are going to be needed as US are completed and classes are added*
+
+5. Sprint Progress Check
+Reviewed work completed so far. Adjusted the plan based on remaining workload.
+
+_**Mar 23, 2025 Team Meeting**_
+Attendees: Riya, Shreya, Brian, Mayank, Bashir Faiaz
+
+1. Finalizing Project Part 4 Components
+
+Confirmed that major features and components were nearly complete. Reviewed any last-minute issues and planned fixes.
+
+2. Firebase Issue Resolved
+
+Verified that the Firebase syncing issue was successfully fixed. Conducted testing to ensure stability.
+
+3. UML & Documentation
+
+Completed the UML diagrams and final documentation updates. Made sure all necessary diagrams were properly formatted.
+
+4. Final Wiki Review
+
+Ensured all updates were completed and reviewed for accuracy. Discussed any last-minute modifications.
+
+5. User Story Completion Check
+
+Team reviewed outstanding user stories to ensure everything was properly implemented. Addressed any inconsistencies or missing features.
+
+_**Mar 30, 2025 Team Meeting**_
+Attendees: Riya, Shreya, Brian, Mayank, Bashir 
+Missing: Faiaz
+
+1. Final Project Review
+The project is mostly done, with only minor final touches remaining. Team reviewed feedback from PP 3 and split up work to take so we make those adjustments.
+
+2. Final Testing & Debugging
+Conducted final tests to ensure everything is working as expected. Fixed any remaining small bugs.
+
+3. Submission & Presentation Prep
+Ensured that all required materials (code, documentation, UML, wiki) were ready for submission. Discussed key points for the project presentation. Planned to meet on Wed before lab to practice demo
+
+4. Wrap-up
+Confirmed that all tasks were completed. Agreed to do a last-minute review before submission.
